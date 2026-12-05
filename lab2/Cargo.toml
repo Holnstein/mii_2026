@@ -1,0 +1,17 @@
+[package]
+name = "lab2"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+
+[dependencies]
+nalgebra = "0.35"
+rand = "0.9"
+rand_distr = "0.5"
+plotters = "0.3"
+
+[lints.rust]
+unsafe_code = "warn"
+
+[lints.clippy]
+all = "warn"
