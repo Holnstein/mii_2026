@@ -9,6 +9,15 @@
 # Сборка Rust
 target/
 
+# Python
+env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
 # Системное
 Thumbs.db
 desktop.ini
