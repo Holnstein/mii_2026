@@ -97,7 +97,7 @@ def task2():
         np.abs(result_permuted - expected)
     )
 
-    print("\n========== ЗАДАЧА 2 ==========")
+    print("\nЗАДАЧА 2")
 
     print("Перестановка:", permutation)
 
@@ -135,7 +135,7 @@ def task3():
 
     J = np.diag(y) - np.outer(y, y)
 
-    print("\n========== ЗАДАЧА 3 ==========")
+    print("\nЗАДАЧА 3")
 
     print("\nИсходный вектор z:")
     print(z)
