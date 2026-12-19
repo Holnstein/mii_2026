@@ -9,12 +9,49 @@
 
 | № | Тема | Папка |
 |---|------|-------|
-| 1 | Метод Якоби: собственные числа и векторы симметричной матрицы (Rust) | [`lab1 jacobi/`](https://github.com/Holnstein/mii_2026/tree/main/lab1%20jacobi) |
+| 1 | Метод Якоби: собственные числа и векторы симметричной матрицы (Rust) | [`lab1 jacobi/`](lab1%20jacobi) |
+| 2 | Свойства случайных матриц: GOE и догадка Вигнера (Rust) | [`lab2/`](lab2) |
+| 3 | Множественная линейная регрессия на данных lipo (Python) | [`lab3/`](lab3) |
+| 4 | Двухслойный перцептрон для расчёта logP (Python) | [`lab4/`](lab4) |
+| 6a | Механизм самовнимания (Python) | [`lab6a/`](lab6a) |
+| 6b | Стохастический градиентный спуск и его модификации (Python) | [`lab6b/`](lab6b) |
 
 ### Лабораторная работа 1 — Метод Якоби
 
-- [Описание и запуск (README лабы)](https://github.com/Holnstein/mii_2026/blob/main/lab1%20jacobi/README.md)
-- [Отчёт (DOCX)](https://github.com/Holnstein/mii_2026/blob/main/lab1%20jacobi/report/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_1_%D0%9C%D0%B5%D1%82%D0%BE%D0%B4_%D0%AF%D0%BA%D0%BE%D0%B1%D0%B8.docx)
-- [Журнал промтов](https://github.com/Holnstein/mii_2026/blob/main/lab1%20jacobi/prompts.md)
-- [Методичка (PDF)](https://github.com/Holnstein/mii_2026/blob/main/lab1%20jacobi/lab1.pdf)
-- [Документация API (cargo doc)](https://github.com/Holnstein/mii_2026/tree/main/lab1%20jacobi/docs)
+- [Описание и запуск (README лабы)](lab1%20jacobi/README.md)
+- [Отчёт (DOCX)](lab1%20jacobi/report/Лабораторная_работа_1_Метод_Якоби.docx)
+- [Журнал промтов](lab1%20jacobi/prompts.md)
+- [Методичка (PDF)](lab1%20jacobi/lab1.pdf)
+- [Документация API (cargo doc)](lab1%20jacobi/docs)
+
+### Лабораторная работа 2 — Свойства случайных матриц
+
+- [Отчёт (DOCX)](lab2/Отчет%20лаб%202.docx)
+- [Методичка (PDF)](lab2/resources/lab2.pdf)
+- [Задание (MD)](lab2/resources/lab2.md)
+
+### Лабораторная работа 3 — Множественная линейная регрессия
+
+- [Отчёт (DOCX)](lab3/отчет.docx)
+- [Статья для сравнения (PDF)](lab3/Статья_для_сравнения.pdf)
+- [Методичка (PDF)](lab3/lab3.pdf)
+
+### Лабораторная работа 4 — Двухслойный перцептрон для logP
+
+- [Описание и запуск (README лабы)](lab4/README.md)
+- [Отчёт (DOCX)](lab4/отчет.docx)
+- [Статья для сравнения (PDF)](lab4/Статья_для_сравнения.pdf)
+- [Методичка (PDF)](lab4/lab4.pdf)
+
+### Лабораторная работа 6a — Механизм самовнимания
+
+- [Ответы на задания (DOCX)](lab6a/Ответы%20на%20задания.docx)
+- [Код (Python)](lab6a/main.py)
+- [Методичка (PDF)](lab6a/lab6a.pdf)
+
+### Лабораторная работа 6b — Стохастический градиентный спуск
+
+- [Ответы на задания (DOCX)](lab6b/Ответы%20на%20задания.docx)
+- [Код (Python)](lab6b/main.py)
+- [Результаты и графики](lab6b/results)
+- [Методичка (PDF)](lab6b/lab6b.pdf)
